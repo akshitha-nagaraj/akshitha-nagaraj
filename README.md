@@ -1,6 +1,6 @@
 ## Akshitha Nagaraj
  
-M.S. in Computer Science from UC Santa Cruz, focused on LLM inference and ML systems.
+I build things and then try to break them. M.S. in Computer Science from UC Santa Cruz(3.97), focused on LLM inference and ML systems.
  
 ### Projects
  
